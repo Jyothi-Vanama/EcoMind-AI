@@ -156,8 +156,4 @@ EcoMind AI — Building Intelligent Solutions for Sustainable Futures 🌱
 
 ## 👩‍💻 My Contributions
 
-As part of Team Visionary Five, I contributed to the overall design, development, and refinement of EcoMind AI.
-
-### My key contributions include:
-
-Contributed to planning the project architecture by defining requirements, features, and workflow, designed the application UI, contributed to the implementation of AI agents, and performed testing, debugging, and overall project refinement.
+As part of Team Visionary Five, I contributed to planning the project architecture by defining requirements, features, and workflow, designed the application UI, contributed to the implementation of AI agents, and performed testing, debugging, and overall project refinement.
