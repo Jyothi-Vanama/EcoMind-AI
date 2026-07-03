@@ -10,25 +10,25 @@ EcoMind AI is an AI-powered sustainability intelligence platform that analyzes e
 
 ---
 
-## 🚀 Features
+##  Features
 
-* 📊 Energy Consumption Analysis
-* 🔍 Anomaly Detection Agent
-* 🎯 Root Cause Analysis Agent
-* 💡 Recommendation Agent
-* 💰 Savings Prediction Agent
-* 🌍 Sustainability Score Calculation
-* 🧠 AI Reasoning Engine
-* 🤖 Gemini-Powered Sustainability Assessment
-* 🎯 Confidence Scoring Agent
-* 🔮 What-If Scenario Simulator
-* 📄 Executive Summary Generator
-* 📈 Interactive Streamlit Dashboard
-* 🌙 Modern Enterprise-Grade UI
+*  Energy Consumption Analysis
+*  Anomaly Detection Agent
+*  Root Cause Analysis Agent
+*  Recommendation Agent
+*  Savings Prediction Agent
+*  Sustainability Score Calculation
+*  AI Reasoning Engine
+*  Gemini-Powered Sustainability Assessment
+*  Confidence Scoring Agent
+*  What-If Scenario Simulator
+*  Executive Summary Generator
+*  Interactive Streamlit Dashboard
+*  Modern Enterprise-Grade UI
 
 ---
 
-## 🏗️ Multi-Agent Architecture
+##  Multi-Agent Architecture
 
 EcoMind AI consists of specialized AI agents:
 
@@ -44,7 +44,7 @@ EcoMind AI consists of specialized AI agents:
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 
@@ -74,7 +74,7 @@ Energy Data → Context Analysis → Investigation → Root Cause Detection → 
 
 ---
 
-## 🔮 What-If Simulator
+##  What-If Simulator
 
 Users can modify:
 
@@ -91,7 +91,7 @@ The system dynamically predicts:
 
 ---
 
-## 📦 Installation
+##  Installation
 
 Clone the repository:
 
@@ -114,7 +114,7 @@ streamlit run streamlit_app.py
 
 ---
 
-## 📈 Sample Outputs
+##  Sample Outputs
 
 * Sustainability Score
 * Carbon Reduction %
@@ -125,7 +125,7 @@ streamlit run streamlit_app.py
 
 ---
 
-## 🔐 Environment Variables
+##  Environment Variables
 
 Create a `.env` file:
 
@@ -135,7 +135,7 @@ GEMINI_API_KEY=YOUR_API_KEY
 
 ---
 
-## 🎯 Future Enhancements
+##  Future Enhancements
 
 * Real-Time IoT Sensor Integration
 * Predictive Maintenance
@@ -151,3 +151,13 @@ GEMINI_API_KEY=YOUR_API_KEY
 **Team Visionary Five**
 
 EcoMind AI — Building Intelligent Solutions for Sustainable Futures 🌱
+
+---
+
+## 👩‍💻 My Contributions
+
+As part of Team Visionary Five, I contributed to the overall design, development, and refinement of EcoMind AI.
+
+### My key contributions include:
+
+Contributed to planning the project architecture by defining requirements, features, and workflow, designed the application UI, contributed to the implementation of AI agents, and performed testing, debugging, and overall project refinement.
