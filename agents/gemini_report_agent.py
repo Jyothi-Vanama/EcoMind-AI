@@ -12,12 +12,18 @@ class GeminiReportAgent:
     def __init__(self):
 
         api_key = os.getenv("GEMINI_API_KEY")
+        
 
-        genai.configure(
-            api_key=api_key
-        )
+        print("API Key:", api_key[:10] if api_key else "None")
 
-        self.model = genai.GenerativeModel("gemini-2.5-flash-lite")
+        genai.configure(api_key=api_key)
+
+        print("Available Models:")
+        for model in genai.list_models():
+            if "generateContent" in model.supported_generation_methods:
+                print(model.name)
+
+        self.model = genai.GenerativeModel("gemini-2.0-flash")
 
     def generate_report(
         self,
